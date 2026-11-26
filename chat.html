@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<titles>SALL WAVE CHAT</title>
+
+</head>
+
+<body>
+<h1>Welcome to SALL WAVE CHAT</h1>
+
+<div class="chat-container">
+
+<div id="messages"></div>
+
+<div class="message-input">
+
+<input type="text" id="messageInput"
+placeholder="Writte a message...">
+
+<button oncelick="sendMessage()">Send</button>
+
+</div>
+
+<style>
+
+body {
+background: #eaf7f7;
+
+font-family: Arial, sans-serif
+
+text-align: center
+
+padding: 20px;
+
+}
+
+h1 {
+
+color: #087f83;
+
+}
+
+.chat-container {
+background: white;
+
+max-width: 600px;
+margin: 30px auto;
+padding: 20px;
+border-radius: 12px;
+}
+#messages {
+height: 350px;
+overflow-y: auto;
+text-align: left;
+padding: 10px;
+border: 1px solid #ddd;
+margin-bottom: 15px;
+}
+.message-input {
+display: flex;
+gap: 10px;
+input {
+flex: 1;
+padding: 12px;
+}
+button {
+background: #087f83;
+color: white;
+border: none;
+padding: 12px 20px;
+cursor: pointer;
+}
+</style>
+<script>
+function sendMessage() {
+const input = document.getElementById("messagesInput");
+const message = document.getElementById("message");
+if (input.value.train() == "") {
+return;
+}
+const message = document.createElement("p");
+message.textContent = input.value;
+message.appendChild(message);
+input.value = "";
+}
+</script>
+<body>
+</html>
+
+
+
